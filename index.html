@@ -3,426 +3,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lucky Foods - Fresh local food and drinks in Uganda. Quality meals at affordable prices.">
-    <meta name="keywords" content="Lucky Foods, Ugandan food, katogo, pilau, fresh food, Uganda restaurant">
+    <meta name="description" content="Lucky Foods - Fresh local food and drinks in Kampala, Uganda. Order online and send your order straight to WhatsApp.">
+    <meta name="keywords" content="Lucky Foods, Ugandan food, katogo, pilau, matooke, Kampala restaurant, order on WhatsApp">
+    <meta name="theme-color" content="#0a8f1c">
     <title>Lucky Foods - Fresh Local Food & Drinks</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #ffffff;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        
-        header {
-            background: linear-gradient(135deg, #0db623 0%, #0a8f1c 100%);
-            color: white;
-            padding: 1rem 0;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        .logo {
-            font-size: 2rem;
-            font-weight: bold;
-            color: white;
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-            flex-wrap: wrap;
-        }
-
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: #d4ffd9;
-        }
-
-        
-        .hero {
-            background: linear-gradient(rgba(13, 182, 35, 0.8), rgba(10, 143, 28, 0.8)),
-                        url('assets/hero-bg.jpg') center/cover;
-            padding: 4rem 2rem;
-            text-align: center;
-            color: white;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-        }
-
-        .hero p {
-            font-size: 1.3rem;
-            margin-bottom: 2rem;
-        }
-
-        
-        .section {
-            padding: 3rem 0;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.5rem;
-            color: #0a8f1c;
-            margin-bottom: 2rem;
-            position: relative;
-        }
-
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 80px;
-            height: 4px;
-            background: #0db623;
-            margin: 10px auto;
-            border-radius: 2px;
-        }
-
-        
-        .menu-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .menu-item {
-            background: white;
-            border: 2px solid #0db623;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .menu-item:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 25px rgba(13, 182, 35, 0.3);
-        }
-
-        .menu-item img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-
-        .menu-item-content {
-            padding: 1.5rem;
-        }
-
-        .menu-item h3 {
-            color: #0a8f1c;
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .menu-item p {
-            color: #666;
-            margin-bottom: 1rem;
-            font-size: 0.95rem;
-        }
-
-        .price {
-            color: #0db623;
-            font-size: 1.3rem;
-            font-weight: bold;
-        }
-
-        
-        .drinks-section {
-            background-color: #f0fff4;
-        }
-
-        
-        .about {
-            background-color: #f9f9f9;
-            text-align: center;
-        }
-
-        .about-content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .about p {
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
-            color: #555;
-        }
-
-    
-        .contact {
-            background-color: #0db623;
-            color: white;
-            text-align: center;
-        }
-
-        .contact h2 {
-            color: white;
-        }
-
-        .contact-info {
-            display: flex;
-            justify-content: center;
-            gap: 3rem;
-            flex-wrap: wrap;
-            margin-top: 2rem;
-        }
-
-        .contact-item {
-            text-align: center;
-        }
-
-        .contact-item h3 {
-            margin-bottom: 0.5rem;
-        }
-
-        
-        footer {
-            background-color: #0a8f1c;
-            color: white;
-            text-align: center;
-            padding: 2rem 0;
-        }
-
-        footer p {
-            margin: 0.5rem 0;
-        }
-
-        
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .hero p {
-                font-size: 1rem;
-            }
-
-            .section-title {
-                font-size: 2rem;
-            }
-
-            .nav-links {
-                gap: 1rem;
-            }
-
-            .contact-info {
-                gap: 2rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .menu-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo">🍀 Lucky Foods</div>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#food">Food Menu</a></li>
-                    <li><a href="#drinks">Drinks</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+
+    <header class="header" id="header">
+        <div class="container nav">
+            <a href="#home" class="logo">🍀 Lucky <span>Foods</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
             </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                    🛒 <span class="cart-btn-label">Cart</span>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+            </div>
         </div>
     </header>
 
-    
     <section class="hero" id="home">
-        <h1>WELCOME TO LUCKY FOODS</h1>
-        <p>The best local food in the area - Shop with us!</p>
-    </section>
-
-    
-    <section class="section" id="food">
-        <div class="container">
-            <h2 class="section-title">Our Local Food Menu</h2>
-            <div class="menu-grid">
-                
-                <div class="menu-item">
-                    <img src="assets/carrot.jpeg" alt="Fresh Carrots">
-                    <div class="menu-item-content">
-                        <h3>Fresh Carrots</h3>
-                        <p>Bright, sweet, and crunchy shredded carrots lightly dressed for a refreshing taste.</p>
-                        <div class="price">UGX 1,500</div>
-                    </div>
-                </div>
-
-                
-                <div class="menu-item">
-                    <img src="assets/katogo.jpg" alt="Katogo">
-                    <div class="menu-item-content">
-                        <h3>Katogo</h3>
-                        <p>Katogo served with creamy beans, slow-cooked for rich flavor and authentic taste.</p>
-                        <div class="price">UGX 7,000</div>
-                    </div>
-                </div>
-
-                
-                <div class="menu-item">
-                    <img src="salads/greenz.jpg" alt="Greenz Salad">
-                    <div class="menu-item-content">
-                        <h3>Greenz Salad</h3>
-                        <p>Vibrant mix of fresh leafy greens, washed and served crisp for a healthy meal.</p>
-                        <div class="price">UGX 1,000</div>
-                    </div>
-                </div>
-
-                
-                <div class="menu-item">
-                    <img src="assets/cabbage.jpeg" alt="Fresh Cabbage">
-                    <div class="menu-item-content">
-                        <h3>Fresh Cabbage</h3>
-                        <p>Freshly shredded cabbage mixed with light vegetables for a crisp, refreshing taste.</p>
-                        <div class="price">UGX 1,200</div>
-                    </div>
-                </div>
-
-                
-                <div class="menu-item">
-                    <img src="assets/pilau.jpeg" alt="Pilau">
-                    <div class="menu-item-content">
-                        <h3>Pilau</h3>
-                        <p>Fragrant spiced rice cooked with tender beef and traditional East African spices.</p>
-                        <div class="price">UGX 8,000</div>
-                    </div>
-                </div>
-
-                
-                <div class="menu-item">
-                    <img src="assets/matooke.png" alt="matooke">
-                    <div class="menu-item-content">
-                        <h3>matooke</h3>
-                        <p>Soft, steamed mashed plantain prepared the traditional Ugandan way</p>
-                        <div class="price">UGX 3,000</div>
-                    </div>
-                </div>
-
-                
-                    </div>
-                </div>
+        <div class="container hero-inner">
+            <span class="status-pill" id="openStatus">Checking hours…</span>
+            <h1>Fresh Ugandan food,<br><em>straight to your door.</em></h1>
+            <p>Pick your meal, fill the basket, and your order lands in our WhatsApp in one tap. No app, no account.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-light">🍽️ Browse the Menu</a>
+                <a href="#" class="btn btn-ghost" id="heroWhatsApp">💬 Chat on WhatsApp</a>
             </div>
+            <ul class="hero-facts">
+                <li><strong id="itemCountStat">9</strong> dishes &amp; drinks</li>
+                <li><strong>7am–10pm</strong> every day</li>
+                <li><strong>Delivery</strong>
+            </ul>
         </div>
     </section>
 
-    
-    <section class="section drinks-section" id="drinks">
+    <section class="section" id="menu">
         <div class="container">
-            <h2 class="section-title">Refreshing Drinks</h2>
-            <div class="menu-grid">
-                
-                <div class="menu-item">
-                    <img src="assets/soda.png" alt="Soda">
-                    <div class="menu-item-content">
-                        <h3>Ice Cold Soda</h3>
-                        <p>Nice and fresh ice cold soda to quench your thirst.</p>
-                        <div class="price">UGX 5,000</div>
-                    </div>
-                </div>
-
-                
-                <div class="menu-item">
-                    <img src="assets/water.jpeg" alt="Water">
-                    <div class="menu-item-content">
-                        <h3>Pure Water</h3>
-                        <p>Pure bottled water in big and small sizes, served cold to keep you refreshed.</p>
-                        <div class="price">UGX 2,000</div>
-                    </div>
-                </div>
-
-                
-                <div class="menu-item">
-                    <img src="assets/juice.png" alt="Juice">
-                    <div class="menu-item-content">
-                        <h3>Tropical Juice</h3>
-                        <p>Tropical fruit juice bursting with natural flavor, served chilled.</p>
-                        <div class="price">UGX 9,000</div>
-                    </div>
-                </div>
+            <div class="section-head">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-sub">Cooked fresh daily in Kampala. Tap “Add” to build your order.</p>
             </div>
+
+            <div class="menu-toolbar">
+                <div class="filters" id="filters" role="tablist"></div>
+                <label class="search">
+                    <span aria-hidden="true">🔍</span>
+                    <input type="search" id="searchInput" placeholder="Search food or drinks…" autocomplete="off">
+                </label>
+            </div>
+
+            <div class="menu-grid" id="menuGrid"></div>
+            <p class="no-results" id="noResults" hidden>No items match your search. Try something else 🙂</p>
         </div>
     </section>
 
-    
+    <section class="section steps-section">
+        <div class="container">
+            <h2 class="section-title">How ordering works</h2>
+            <ol class="steps">
+                <li><span>1</span><h3>Pick your food</h3><p>Add dishes and drinks to your cart and adjust quantities.</p></li>
+                <li><span>2</span><h3>Fill in your details</h3><p>Name, phone, and delivery address or pickup.</p></li>
+                <li><span>3</span><h3>Send on WhatsApp</h3><p>Your full order opens in WhatsApp, ready to send to us.</p></li>
+            </ol>
+        </div>
+    </section>
+
     <section class="section about" id="about">
-        <div class="container">
-            <h2 class="section-title">About Lucky Foods</h2>
-            <div class="about-content">
+        <div class="container about-grid">
+            <img src="images/katogo.jpg" alt="A plate of katogo" loading="lazy">
+            <div>
+                <h2 class="section-title left">About Lucky Foods</h2>
                 <p>At Lucky Foods, we pride ourselves on serving the freshest local ingredients prepared with care and tradition. Our menu features authentic Ugandan and East African dishes that bring the true taste of home to your table.</p>
                 <p>Whether you're looking for a quick bite or a full meal, we have something for everyone. All our food is prepared daily with love and served with a smile.</p>
             </div>
         </div>
     </section>
 
-    
     <section class="section contact" id="contact">
         <div class="container">
-            <h2 class="section-title">Visit Us Today</h2>
-            <div class="contact-info">
-                <div class="contact-item">
+            <h2 class="section-title light">Visit Us Today</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
                     <h3>📍 Location</h3>
                     <p>123 Main Street<br>Kampala, Uganda</p>
                 </div>
-                <div class="contact-item">
-                    <h3>📞 Phone</h3>
-                    <p>+256 779671678</p>
+                <div class="contact-card">
+                    <h3>📞 Phone / WhatsApp</h3>
+                    <p><a href="tel:+256779671678">+256 779 671 678</a></p>
                 </div>
-                <div class="contact-item">
+                <div class="contact-card">
                     <h3>🕐 Hours</h3>
-                    <p>Monday - Sunday<br>7:00 AM - 10:00 PM</p>
+                    <p>Monday – Sunday<br>7:00 AM – 10:00 PM</p>
                 </div>
             </div>
         </div>
     </section>
 
-    
-    <footer>
+    <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Lucky Foods. All Rights Reserved.</p>
+            <p>&copy; <span id="year">2026</span> Lucky Foods. All Rights Reserved.</p>
             <p>Fresh Food • Great Taste • Affordable Prices</p>
         </div>
     </footer>
+
+    <a href="#" class="wa-float" id="waFloat" aria-label="Chat with Lucky Foods on WhatsApp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2a13 13 0 0 0 6.6 1.8c7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.5 10.5 0 0 1-1.7-5.7C5.1 10 10 5.3 16 5.3s10.9 4.7 10.9 10.5S22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-1.9-1-3.2-1.7-4.4-3.8-.3-.6.3-.5 1-1.8.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+    </a>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="drawer" id="cartDrawer" aria-label="Your order" aria-hidden="true">
+        <div class="drawer-head">
+            <h2>🛒 Your Order</h2>
+            <button class="icon-btn" id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+        <div class="drawer-body" id="cartItems"></div>
+        <div class="drawer-foot">
+            <div class="total-row"><span>Items</span><span id="cartItemsCount">0</span></div>
+            <div class="total-row grand"><span>Total</span><span id="cartTotal">UGX 0</span></div>
+            <button class="btn btn-primary block" id="checkoutBtn" disabled>Proceed to Checkout</button>
+            <button class="link-btn" id="clearCart">Clear cart</button>
+        </div>
+    </aside>
+
+    <!-- ===== CHECKOUT MODAL ===== -->
+    <div class="modal-wrap" id="checkoutModal" aria-hidden="true">
+        <div class="modal" role="dialog" aria-labelledby="checkoutTitle">
+            <div class="modal-head">
+                <h2 id="checkoutTitle">📝 Checkout</h2>
+                <button class="icon-btn" id="closeCheckout" aria-label="Close checkout">✕</button>
+            </div>
+            <form class="modal-body" id="checkoutForm" novalidate>
+                <div class="order-summary" id="orderSummary"></div>
+
+                <div class="field">
+                    <label for="customerName">Full Name *</label>
+                    <input type="text" id="customerName" placeholder="e.g. John Mugabi" autocomplete="name">
+                    <small class="error" data-for="customerName"></small>
+                </div>
+                <div class="field">
+                    <label for="customerPhone">Phone Number *</label>
+                    <input type="tel" id="customerPhone" placeholder="e.g. 0779 123 456" autocomplete="tel">
+                    <small class="error" data-for="customerPhone"></small>
+                </div>
+
+                <div class="field">
+                    <label>Order Type *</label>
+                    <div class="segmented" id="orderType">
+                        <button type="button" class="seg active" data-type="delivery">🛵 Delivery</button>
+                        <button type="button" class="seg" data-type="pickup">🏪 Pickup</button>
+                    </div>
+                </div>
+
+                <div class="field" id="addressField">
+                    <label for="customerAddress">Delivery Address *</label>
+                    <textarea id="customerAddress" placeholder="Street, area, landmark…" autocomplete="street-address"></textarea>
+                    <small class="error" data-for="customerAddress"></small>
+                </div>
+
+                <div class="field">
+                    <label for="orderTime">When do you want it?</label>
+                    <select id="orderTime">
+                        <option value="As soon as possible">As soon as possible</option>
+                        <option value="In 30 minutes">In 30 minutes</option>
+                        <option value="In 1 hour">In 1 hour</option>
+                        <option value="In 2 hours">In 2 hours</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="orderNotes">Special Notes (optional)</label>
+                    <textarea id="orderNotes" placeholder="e.g. Less spicy, extra sauce…"></textarea>
+                </div>
+
+                <label class="remember">
+                    <input type="checkbox" id="rememberMe" checked> Remember my details on this device
+                </label>
+
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" id="cancelCheckout">Cancel</button>
+                    <button type="submit" class="btn btn-wa">📱 Send Order via WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>
